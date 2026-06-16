@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <div class="display-section">
+                <input type="text" id="display" class="display" placeholder="0" readonly>
+            </div>
+            
+            <div class="mode-toggle">
+                <button id="basicBtn" class="mode-btn active">Basic</button>
+                <button id="scientificBtn" class="mode-btn">Scientific</button>
+            </div>
+
+            <!-- Basic Calculator -->
+            <div id="basicCalc" class="calc-mode active">
+                <div class="button-grid">
+                    <button class="btn function" onclick="clearDisplay()">AC</button>
+                    <button class="btn function" onclick="deleteLast()">DEL</button>
+                    <button class="btn function" onclick="appendOperator('%')">%</button>
+                    <button class="btn operator" onclick="appendOperator('/')">/</button>
+
+                    <button class="btn number" onclick="appendNumber('7')">7</button>
+                    <button class="btn number" onclick="appendNumber('8')">8</button>
+                    <button class="btn number" onclick="appendNumber('9')">9</button>
+                    <button class="btn operator" onclick="appendOperator('*')">*</button>
+
+                    <button class="btn number" onclick="appendNumber('4')">4</button>
+                    <button class="btn number" onclick="appendNumber('5')">5</button>
+                    <button class="btn number" onclick="appendNumber('6')">6</button>
+                    <button class="btn operator" onclick="appendOperator('-')">-</button>
+
+                    <button class="btn number" onclick="appendNumber('1')">1</button>
+                    <button class="btn number" onclick="appendNumber('2')">2</button>
+                    <button class="btn number" onclick="appendNumber('3')">3</button>
+                    <button class="btn operator" onclick="appendOperator('+')">+</button>
+
+                    <button class="btn number" onclick="appendNumber('0')" style="grid-column: 1 / 3;">0</button>
+                    <button class="btn number" onclick="appendNumber('.')">.</button>
+                    <button class="btn equals" onclick="calculate()">=</button>
+                </div>
+            </div>
+
+            <!-- Scientific Calculator -->
+            <div id="scientificCalc" class="calc-mode">
+                <div class="button-grid scientific">
+                    <button class="btn function" onclick="clearDisplay()">AC</button>
+                    <button class="btn function" onclick="deleteLast()">DEL</button>
+                    <button class="btn function" onclick="appendOperator('%')">%</button>
+                    <button class="btn operator" onclick="appendOperator('/')">/</button>
+
+                    <button class="btn trig" onclick="appendFunction('sin(')">sin</button>
+                    <button class="btn trig" onclick="appendFunction('cos(')">cos</button>
+                    <button class="btn trig" onclick="appendFunction('tan(')">tan</button>
+                    <button class="btn operator" onclick="appendOperator('*')">*</button>
+
+                    <button class="btn trig" onclick="appendFunction('asin(')">asin</button>
+                    <button class="btn trig" onclick="appendFunction('acos(')">acos</button>
+                    <button class="btn trig" onclick="appendFunction('atan(')">atan</button>
+                    <button class="btn operator" onclick="appendOperator('-')">-</button>
+
+                    <button class="btn function" onclick="appendFunction('sqrt(')">√</button>
+                    <button class="btn function" onclick="appendFunction('log(')">log</button>
+                    <button class="btn function" onclick="appendFunction('ln(')">ln</button>
+                    <button class="btn operator" onclick="appendOperator('+')">+</button>
+
+                    <button class="btn function" onclick="appendPower()">x²</button>
+                    <button class="btn function" onclick="appendFunction('Math.PI')">π</button>
+                    <button class="btn function" onclick="appendFunction('Math.E')">e</button>
+                    <button class="btn equals" onclick="calculate()">=</button>
+
+                    <button class="btn number" onclick="appendNumber('7')">7</button>
+                    <button class="btn number" onclick="appendNumber('8')">8</button>
+                    <button class="btn number" onclick="appendNumber('9')">9</button>
+                    <button class="btn function" onclick="toggleSign()">+/-</button>
+
+                    <button class="btn number" onclick="appendNumber('4')">4</button>
+                    <button class="btn number" onclick="appendNumber('5')">5</button>
+                    <button class="btn number" onclick="appendNumber('6')">6</button>
+                    <button class="btn function" onclick="appendFunction('1/(')">1/x</button>
+
+                    <button class="btn number" onclick="appendNumber('1')">1</button>
+                    <button class="btn number" onclick="appendNumber('2')">2</button>
+                    <button class="btn number" onclick="appendNumber('3')">3</button>
+                    <button class="btn function" onclick="appendParenthesis()">( )</button>
+
+                    <button class="btn number" onclick="appendNumber('0')" style="grid-column: 1 / 3;">0</button>
+                    <button class="btn number" onclick="appendNumber('.')">.</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
