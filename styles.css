@@ -6,19 +6,56 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     min-height: 100vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 20px;
+    color: #fff;
+    background-image:
+        repeating-linear-gradient(180deg, #e5a1a1 0, #e5a1a1 8px, #faf4ee 8px, #faf4ee 16px),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 24 L16 6 L28 24 Z' fill='%23608ad6'/%3E%3Cpath d='M6 24 L16 10 L26 24 Z' fill='%234d74c5'/%3E%3Cpath d='M14 18 L16 14 L18 18 Z' fill='%23d2e3ff'/%3E%3C/svg%3E");
+    background-size: 100% 100%, 140px 140px;
+    background-position: top center, 0 0;
+    background-repeat: repeat;
 }
 
 .container {
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 100%;
+    max-width: 480px;
 }
+
+.hero {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 18px 24px;
+    background: rgba(210, 235, 255, 0.9);
+    border: 5px solid #d92d3d;
+    border-radius: 20px;
+}
+
+.hero h1 {
+    margin-bottom: 8px;
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: 0.08em;
+    color: #0b3c8b;
+    text-shadow: 0 0 18px rgba(255,255,255,0.65);
+}
+
+.hero p {
+    margin: 0 auto;
+    max-width: 26rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #10356d;
+    letter-spacing: 0.02em;
+    text-shadow: 0 0 10px rgba(255,255,255,0.45);
+}
+
 
 .calculator {
     background: #fff;
@@ -71,13 +108,13 @@ body {
 }
 
 .mode-btn.active {
-    background: #667eea;
+    background: #3b74e4;
     color: white;
-    border-color: #667eea;
+    border-color: #3b74e4;
 }
 
 .mode-btn:hover {
-    border-color: #667eea;
+    border-color: #2f5fca;
 }
 
 .calc-mode {
@@ -124,13 +161,13 @@ body {
 }
 
 .operator {
-    background: #667eea;
+    background: #3b74e4;
     color: white;
     font-size: 20px;
 }
 
 .operator:hover {
-    background: #5568d3;
+    background: #2f5fca;
 }
 
 .equals {
