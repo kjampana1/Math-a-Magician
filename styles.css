@@ -32,33 +32,33 @@ body {
 .hero {
     position: relative;
     text-align: center;
-    margin-bottom: 30px;
-    padding: 28px 24px 18px;
+    margin-bottom: 22px;
+    padding: 22px 18px 14px;
     background: rgba(210, 235, 255, 0.9);
     border: 5px solid #d92d3d;
-    border-radius: 20px;
+    border-radius: 18px;
 }
 
 .hero-icon {
     position: absolute;
-    top: -28px;
+    top: -26px;
     left: 50%;
     transform: translateX(-50%);
-    font-size: 2.6rem;
+    font-size: 2.2rem;
     display: inline-block;
-    letter-spacing: 0.2em;
-    padding: 4px 10px;
+    letter-spacing: 0.16em;
+    padding: 4px 8px;
     background: rgba(255,255,255,0.9);
     border-radius: 999px;
-    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
 }
 
 .hero h1 {
     margin-bottom: 8px;
-    font-size: clamp(2rem, 4vw, 3rem);
+    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
     letter-spacing: 0.08em;
     color: #0b3c8b;
-    text-shadow: 0 0 18px rgba(255,255,255,0.65);
+    text-shadow: 0 0 16px rgba(255,255,255,0.65);
 }
 
 .hero p {
@@ -76,19 +76,19 @@ body {
     background: #fff;
     border-radius: 20px;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-    padding: 20px;
+    padding: 18px;
     width: 100%;
-    max-width: 400px;
+    max-width: 380px;
 }
 
 .display-section {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .display {
     width: 100%;
-    padding: 20px;
-    font-size: 32px;
+    padding: 18px;
+    font-size: 30px;
     text-align: right;
     border: 2px solid #e0e0e0;
     border-radius: 10px;
@@ -105,17 +105,17 @@ body {
 
 .mode-toggle {
     display: flex;
-    gap: 10px;
-    margin-bottom: 20px;
+    gap: 8px;
+    margin-bottom: 16px;
 }
 
 .mode-btn {
     flex: 1;
-    padding: 10px;
+    padding: 8px;
     border: 2px solid #e0e0e0;
     background: #f5f5f5;
     border-radius: 8px;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -143,7 +143,7 @@ body {
 .button-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+    gap: 8px;
 }
 
 .button-grid.scientific {
@@ -151,8 +151,8 @@ body {
 }
 
 .btn {
-    padding: 15px;
-    font-size: 18px;
+    padding: 12px;
+    font-size: 16px;
     font-weight: 600;
     border: none;
     border-radius: 8px;
